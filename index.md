@@ -269,7 +269,7 @@ rule GuestCheckout {
 <section class="section section-block">
   <div class="section-head section-head--center" data-reveal>
     <span class="eyebrow">On single sources of truth</span>
-    <h2 class="h2 section-head__title">Redundancy here isn&rsquo;t duplication. It&rsquo;s a check.</h2>
+    <h2 class="h2 section-head__title">Redundancy isn&rsquo;t duplication, it&rsquo;s resilience.</h2>
     <p class="lead section-head__lead">A common objection: a behavioural model beside the code violates single-source-of-truth. But code captures both intentional and accidental behaviour, with no mechanism to tell them apart &mdash; is that authentication quirk a feature or a bug? The code can&rsquo;t tell you. You need something outside the code to even say &ldquo;this is wrong.&rdquo; Engineers already accept this elsewhere.</p>
   </div>
 
@@ -292,7 +292,7 @@ rule GuestCheckout {
   </div>
 
   <blockquote class="pull-quote" data-reveal>
-    <p>When code and model disagree, that disagreement is <em>information</em>. Redundancy, in this context, isn&rsquo;t overhead. It&rsquo;s <em>resilience</em>.</p>
+    <p>When code and model disagree, that disagreement is <em>information</em>.</p>
   </blockquote>
 </section>
 
