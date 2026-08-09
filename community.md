@@ -3,6 +3,8 @@ layout: default
 title: Community
 ---
 
+## Get involved
+
 Allium is open source and we welcome contributions at any level, whether that's fixing a bug, improving a skill or adding editor support. The ecosystem spans several repositories.
 
 | Repository | Purpose |
