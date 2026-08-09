@@ -211,7 +211,7 @@ rule GuestCheckout {
     </div>
   </div>
 
-  <p class="section-coda" data-reveal>The model doesn&rsquo;t need to be clever enough to spot the issue in prose &mdash; the structure does that work. Markdown can capture robust behaviour with enough diligence, but that diligence falls entirely on the author. Allium&rsquo;s constraints guide you toward completeness and consistency.</p>
+  <p class="section-coda" data-reveal>The model doesn&rsquo;t need to be clever enough to spot the issue in prose. The structure does that work. Markdown can capture robust behaviour with enough diligence, but that diligence falls entirely on the author. Allium&rsquo;s constraints guide you toward completeness and consistency.</p>
 </section>
 
 <hr class="rule">
@@ -221,14 +221,14 @@ rule GuestCheckout {
   <div class="section-head" data-reveal>
     <span class="eyebrow">Two directions of travel</span>
     <h2 class="h2 section-head__title">The specification and the code evolve together.</h2>
-    <p class="lead section-head__lead">Refining a behavioural model alongside implementation deepens your understanding of both the problem and your solution. LLMs generate code from descriptions, shifting where design thinking happens &mdash; the specification becomes the site of that thinking, and the code its expression.</p>
+    <p class="lead section-head__lead">Refining a behavioural model alongside implementation deepens your understanding of both the problem and your solution. LLMs generate code from descriptions, shifting where design thinking happens: the specification becomes the site of that thinking, and the code its expression.</p>
   </div>
 
   <div class="flow-rail" data-reveal>
     <div class="flow-node">
       <span class="flow-node__tag">source</span>
       <span class="flow-node__title">Intent</span>
-      <p class="flow-node__desc">What you meant the system to do &mdash; goals, constraints, the behaviour you actually intended.</p>
+      <p class="flow-node__desc">What you meant the system to do: goals, constraints, the behaviour you actually intended.</p>
     </div>
 
     <div class="flow-arrow flow-arrow--fwd">
@@ -239,7 +239,7 @@ rule GuestCheckout {
     <div class="flow-node flow-node--spec">
       <span class="flow-node__tag">model.allium</span>
       <span class="flow-node__title">Specification</span>
-      <p class="flow-node__desc">The durable artefact both directions meet in &mdash; the shared site where design thinking now lives.</p>
+      <p class="flow-node__desc">The durable artefact where both directions meet, and the shared site where design thinking now lives.</p>
     </div>
 
     <div class="flow-arrow flow-arrow--back">
@@ -270,7 +270,7 @@ rule GuestCheckout {
   <div class="section-head section-head--center" data-reveal>
     <span class="eyebrow">On single sources of truth</span>
     <h2 class="h2 section-head__title">Redundancy isn&rsquo;t duplication, it&rsquo;s resilience.</h2>
-    <p class="lead section-head__lead">A common objection: a behavioural model beside the code violates single-source-of-truth. But code captures both intentional and accidental behaviour, with no mechanism to tell them apart &mdash; is that authentication quirk a feature or a bug? The code can&rsquo;t tell you. You need something outside the code to even say &ldquo;this is wrong.&rdquo; Engineers already accept this elsewhere.</p>
+    <p class="lead section-head__lead">A common objection: a behavioural model beside the code violates single-source-of-truth. But code captures both intentional and accidental behaviour, with no mechanism to tell them apart. Is that authentication quirk a feature or a bug? The code can&rsquo;t tell you. You need something outside the code to even say &ldquo;this is wrong.&rdquo; Engineers already accept this elsewhere.</p>
   </div>
 
   <div class="trio" data-reveal>
