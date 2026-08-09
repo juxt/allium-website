@@ -47,23 +47,3 @@ Type `/allium` to get started and Allium examines your project, then offers to d
 </div>
 
 The [elicitation guide](https://github.com/juxt/allium/blob/main/skills/elicit/SKILL.md) and [distillation guide](https://github.com/juxt/allium/blob/main/skills/distill/SKILL.md) cover both approaches in detail. The `allium` CLI, maintained in [juxt/allium-tools](https://github.com/juxt/allium-tools), validates and analyses your spec files; install it alongside the skills to catch structural errors as you build.
-
-## Get involved
-
-Allium is open source across several repositories, and contributions are welcome at any level.
-
-| Repository | Purpose |
-|---|---|
-| [juxt/allium](https://github.com/juxt/allium) | Spec language, grammar and skills |
-| [juxt/allium-tools](https://github.com/juxt/allium-tools) | CLI validator, parser and analysis tools |
-| [juxt/nvim-allium](https://github.com/juxt/nvim-allium) | Neovim plugin: LSP, tree-sitter highlighting and diagnostics |
-| [juxt/allium-mode](https://github.com/juxt/allium-mode) | Emacs major mode |
-| [juxt/tree-sitter-allium](https://github.com/juxt/tree-sitter-allium) | Tree-sitter grammar |
-| [juxt/homebrew-allium](https://github.com/juxt/homebrew-allium) | Homebrew tap for macOS |
-| [juxt/allium-trials](https://github.com/juxt/allium-trials) | Evaluation harness for benchmarking the skills |
-
-Whether you're fixing a bug, improving a skill or adding editor support, pull requests are welcome. If you're not sure where to start, open an issue or bring it to the community.
-
-### Community
-
-Join the [Allium user group](https://allium.discourse.group/) to discuss specs, share approaches and ask questions. There's also a weekly Allium Zoom every Wednesday at 3pm BST. Details and the link are in the forum.
