@@ -37,7 +37,7 @@ Pick the method that suits your platform. Pre-built binaries for macOS, Windows 
 Homebrew is the simplest route:
 
 ```bash
-brew tap juxt/allium && brew install allium
+brew trust juxt/allium && brew tap juxt/allium && brew install allium
 ```
 
 If you already have a Rust toolchain, you can install from crates.io instead:
@@ -45,6 +45,8 @@ If you already have a Rust toolchain, you can install from crates.io instead:
 ```bash
 cargo install allium-cli
 ```
+
+After installing the CLI, you might need to restart Claude CLI before Allium CLI becomes available to Claude Code.
 
 ### Windows
 

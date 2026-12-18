@@ -165,12 +165,14 @@ Without the CLI, your LLM derives test obligations by reading the spec directly.
 Install with Homebrew or Cargo:
 
 ```
-brew tap juxt/allium && brew install allium
+brew trust juxt/allium && brew tap juxt/allium && brew install allium
 ```
 
 ```
 cargo install allium-cli
 ```
+
+After installing the CLI, you might need to restart Claude CLI before Allium CLI becomes available to Claude Code.
 
 With the CLI installed, your LLM also validates every `.allium` file after writing or editing it, catching structural errors before they accumulate.
 
